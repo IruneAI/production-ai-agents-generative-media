@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "mode": "endpoint",
+  "startup_s": null,
+  "ready_wait_s": null,
+  "load_s": null,
+  "latency_s": [
+    1.7773,
+    1.7869,
+    1.7018,
+    1.7768,
+    1.7034,
+    1.7307,
+    1.8845,
+    1.7734,
+    1.7192,
+    1.8011
+  ],
+  "billable_s": null,
+  "billing_basis": "unavailable",
+  "config": {
+    "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+    "prompts": [
+      "a compass over a city of interconnected buildings, representing software architecture",
+      "data flowing as glowing streams between server towers",
+      "a rocket launching from a conveyor belt, representing deployment pipeline",
+      "a shield protecting a network of nodes, representing security",
+      "a lighthouse scanning dashboards in the night, representing observability",
+      "a map with paths and signposts, representing developer onboarding",
+      "puzzle pieces fitting into a circuit board, representing integrations",
+      "a library of glowing books on server racks, representing documentation",
+      "gears turning inside a transparent cube, representing core business logic",
+      "a bridge connecting two islands of servers, representing APIs"
+    ],
+    "style": ", flat isometric illustration, soft blue and orange palette, clean minimal tech style, no text",
+    "seed": 7,
+    "params": {
+      "width": 512,
+      "height": 512,
+      "num_inference_steps": 20,
+      "guidance_scale": 4.5,
+      "negative_prompt": ""
+    }
+  },
+  "env": {
+    "driver": null,
+    "cuda": null,
+    "torch": null,
+    "diffusers": null,
+    "peak_vram_gb": null,
+    "gpu": "L40S"
+  },
+  "assets": [
+    {
+      "file": "asset-000.png",
+      "bytes": 384901,
+      "sha256": "21526f043fc68d6ba0b0f86ad4d05e44cba8db256fe30895ac49f0a5c5200a09"
+    },
+    {
+      "file": "asset-001.png",
+      "bytes": 475195,
+      "sha256": "6e8697ed09b0bcde17852abbb17841321f3ece91f995e0ccbf96fcc6f5313aec"
+    },
+    {
+      "file": "asset-002.png",
+      "bytes": 214151,
+      "sha256": "03361b743a2735b9d62ac88af8ebe99882f858ad1ba6b4687164979f6ffeea89"
+    },
+    {
+      "file": "asset-003.png",
+      "bytes": 307369,
+      "sha256": "28def92d172805e90b8ba57ef944ba89180d2cb1941e0aeb076b4acd578d98e4"
+    },
+    {
+      "file": "asset-004.png",
+      "bytes": 222785,
+      "sha256": "63f2adc4cebe2b2f6d4623a5bc4639d38e210f9b006dd83ce3b3a0eb4419bc83"
+    },
+    {
+      "file": "asset-005.png",
+      "bytes": 285411,
+      "sha256": "9610c2d1a32778afb35c7fdc799b0a0479044b2835e653cecaf2a093fb540e5d"
+    },
+    {
+      "file": "asset-006.png",
+      "bytes": 366708,
+      "sha256": "33d609dbf1e18e0ab0be1ae1666b46d59c2058ae6c6172d09086775b4954d7bf"
+    },
+    {
+      "file": "asset-007.png",
+      "bytes": 372191,
+      "sha256": "cce96f383096b51a8bf04d51d9ebab70cd1b4f3a77861d458da09dfb999ad4e0"
+    },
+    {
+      "file": "asset-008.png",
+      "bytes": 238188,
+      "sha256": "fafec6c5ea5d5549abf39d45ab1f36d68ac39539db044d222db391830ca501f0"
+    },
+    {
+      "file": "asset-009.png",
+      "bytes": 359913,
+      "sha256": "9c2c8cf7dae70b2bfac7665353adcdd1b0790d689099b9c1a45c47d99204e732"
+    }
+  ],
+  "status": "completed"
+}
